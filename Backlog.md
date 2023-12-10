@@ -1,6 +1,7 @@
 ⬜✅
 # Movies
-Thumbnails
+⬜ Create movie with thumbnail
+⬜ Get movie(s) with thumbnail
 
 # Images
 ✅ Images service for thumbnail and avatar
