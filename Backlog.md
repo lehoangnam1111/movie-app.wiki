@@ -1,4 +1,7 @@
 ⬜✅
+# Movies
+Thumbnails
+
 # Images
 ✅ Images service for thumbnail and avatar
 
@@ -6,7 +9,7 @@
 ✅ Search movie by title, description, date, 
 
 # Admin
-⬜ Allow movie watch without sign-in, but only count views from signed-in people 
+✅ Allow movie watch without sign-in, but only count views from signed-in people 
 
 ⬜ Add Comments to the Movie table
 Comments: {userid, comment}
