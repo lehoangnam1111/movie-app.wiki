@@ -1,4 +1,8 @@
 ⬜✅
+
+# Populate data
+⬜ Movies
+
 # Movie List
 ⬜ Create movie list
 ⬜ Edit movie list (with authorization)
