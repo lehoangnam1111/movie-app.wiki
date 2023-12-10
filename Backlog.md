@@ -15,7 +15,7 @@ Comments: {userid, comment}\n
 
 ⬜ Admin: Live traffic timeline \n
 
-⬜ Admin: Comment count/ Rating of each movie (timeline) \n
+⬜ Admin: Comment count/ Rating of each movie (timeline) 
 
 ⬜ Most watched genre/ movie (timeline) \n
 
