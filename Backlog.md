@@ -1,8 +1,16 @@
-1. Allow movie watch without sign in, but only count view from signed in people
-2. Add Comments to the Movie table
+⬜✅
+# Images
+✅ Images service for thumbnail and avatar
+
+# Search
+✅ Search movie by title, description, date, 
+
+# Admin
+⬜ Allow movie watch without sign-in, but only count views from signed-in people
+⬜ Add Comments to the Movie table
 Comments: {userid, comment}
-3. Add Ratings to the Movie table
-4. Admin: Live traffic timeline
-5. Admin: Comment count/ Rating of each movie (timeline)
-6. Most watched genre/ movie (timeline)
-7. User info display
+⬜ Add Ratings to the Movie table
+⬜ Admin: Live traffic timeline
+⬜ Admin: Comment count/ Rating of each movie (timeline)
+⬜ Most watched genre/ movie (timeline)
+⬜ User info display
