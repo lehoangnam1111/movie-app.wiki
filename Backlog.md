@@ -7,10 +7,16 @@
 
 # Admin
 ⬜ Allow movie watch without sign-in, but only count views from signed-in people
+
 ⬜ Add Comments to the Movie table
 Comments: {userid, comment}
+
 ⬜ Add Ratings to the Movie table
+
 ⬜ Admin: Live traffic timeline
+
 ⬜ Admin: Comment count/ Rating of each movie (timeline)
+
 ⬜ Most watched genre/ movie (timeline)
+
 ⬜ User info display
