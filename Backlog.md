@@ -6,17 +6,17 @@
 ✅ Search movie by title, description, date, 
 
 # Admin
-⬜ Allow movie watch without sign-in, but only count views from signed-in people \n
+⬜ Allow movie watch without sign-in, but only count views from signed-in people 
 
 ⬜ Add Comments to the Movie table
-Comments: {userid, comment}\n
+Comments: {userid, comment}
 
-⬜ Add Ratings to the Movie table \n
+⬜ Add Ratings to the Movie table 
 
-⬜ Admin: Live traffic timeline \n
+⬜ Admin: Live traffic timeline 
 
 ⬜ Admin: Comment count/ Rating of each movie (timeline) 
 
-⬜ Most watched genre/ movie (timeline) \n
+⬜ Most watched genre/ movie (timeline) 
 
 ⬜ User info display
