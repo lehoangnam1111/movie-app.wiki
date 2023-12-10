@@ -5,3 +5,4 @@ Comments: {userid, comment}
 4. Admin: Live traffic timeline
 5. Admin: Comment count/ Rating of each movie (timeline)
 6. Most watched genre/ movie (timeline)
+7. User info display
