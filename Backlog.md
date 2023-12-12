@@ -5,11 +5,14 @@
 
 # Movie List
 ⬜ Create movie list
+
 ⬜ Edit movie list (with authorization)
+
 ⬜ Delete movie list (with authorization)
 
 # Movies
 ⬜ Create movie with thumbnail
+
 ⬜ Get movie(s) with thumbnail
 
 # Images
