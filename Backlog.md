@@ -4,9 +4,9 @@
 ⬜ Movies
 
 # Movie List
-⬜ Create movie list
+✅ Create movie list
 
-⬜ Edit movie list (with authorization)
+✅ Edit movie list (with authorization)
 
 ⬜ Delete movie list (with authorization)
 
