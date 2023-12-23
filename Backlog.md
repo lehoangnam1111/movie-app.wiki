@@ -6,8 +6,6 @@
 # Movie List
 ✅ Create movie list
 
-✅ Edit movie list (with authorization)
-
 ⬜ Update movie list (with authorization)
 
 ⬜ Delete movie list (with authorization)
