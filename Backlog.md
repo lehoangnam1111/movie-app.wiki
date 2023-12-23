@@ -8,12 +8,18 @@
 
 ✅ Edit movie list (with authorization)
 
+⬜ Update movie list (with authorization)
+
 ⬜ Delete movie list (with authorization)
 
 # Movies
 ⬜ Create movie with thumbnail
 
 ⬜ Get movie(s) with thumbnail
+
+⬜ Update movie (with admin/content_admin authorization)
+
+⬜ Delete movie (with admin/content_admin authorization)
 
 # Images
 ✅ Images service for thumbnail and avatar
@@ -29,10 +35,10 @@ Comments: {userid, comment}
 
 ⬜ Add Ratings to the Movie table 
 
-⬜ Admin: Live traffic timeline 
-
 ⬜ Admin: Comment count/ Rating of each movie (timeline) 
 
 ⬜ Most watched genre/ movie (timeline) 
 
 ⬜ User info display
+
+⬜ Admin: Live traffic timeline 
