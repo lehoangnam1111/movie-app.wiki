@@ -8,8 +8,6 @@ VALUES ('admin', 'Admin', '2000-12-21', True, True, True, 'admin', '$2b$12$3TLgH
 # Populate data
 ⬜ Movies
 
-# Search
-
 # Movie List
 ✅ Create movie list
 
@@ -28,7 +26,26 @@ VALUES ('admin', 'Admin', '2000-12-21', True, True, True, 'admin', '$2b$12$3TLgH
 
 ✅ Update movie (with admin/content_admin authorization)
 
-⬜ Delete movie (with admin/content_admin authorization)
+⬜ Delete movie (with admin/content_admin authorization) 
+
+# Comments
+
+⬜ Create comments
+
+⬜ Get comments by movie id
+
+⬜ Update comments
+
+⬜ Delete comments
+
+# Ratings
+⬜ Create Rating
+
+⬜ Get Rating by movie id
+
+⬜ Update Rating
+
+⬜ Delete Rating
 
 # Images
 ✅ Images service for thumbnail and avatar
@@ -39,15 +56,8 @@ VALUES ('admin', 'Admin', '2000-12-21', True, True, True, 'admin', '$2b$12$3TLgH
 # Admin
 ✅ Allow movie watch without sign-in, but only count views from signed-in people 
 
-⬜ Add Comments to the Movie table
-Comments: {userid, comment}
-
-⬜ Add Ratings to the Movie table 
-
 ⬜ Admin: Comment count/ Rating of each movie (timeline) 
 
 ⬜ Most watched genre/ movie (timeline) 
-
-⬜ User info display
 
 ⬜ Admin: Live traffic timeline 
