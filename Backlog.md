@@ -8,19 +8,25 @@ VALUES ('admin', 'Admin', '2000-12-21', True, True, True, 'admin', '$2b$12$3TLgH
 # Populate data
 ⬜ Movies
 
+# Search
+
 # Movie List
 ✅ Create movie list
+
+✅ Get my movie list
+
+✅ Get public movie list
 
 ⬜ Update movie list (with authorization)
 
 ⬜ Delete movie list (with authorization)
 
 # Movies
-⬜ Create movie with thumbnail
+✅ Create movie with thumbnail
 
 ⬜ Get movie(s) with thumbnail
 
-⬜ Update movie (with admin/content_admin authorization)
+✅ Update movie (with admin/content_admin authorization)
 
 ⬜ Delete movie (with admin/content_admin authorization)
 
