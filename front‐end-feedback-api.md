@@ -12,6 +12,6 @@
 ⬜ Update movie api will handle: add, delete movies
 
 # Movies
-⬜ date_of_release type change into date
+✅ date_of_release type change into date
 
-⬜ /register_view/{movie_id} return code 500
+✅ /register_view/{movie_id} return code 500
