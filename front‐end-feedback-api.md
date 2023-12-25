@@ -2,6 +2,7 @@
 # User
 ## /signup
 ⬜ date_of_birth type change into date
+
 ⬜ remove email (? pending ?)
 
 ## Test all user's api for normal user and content admin
