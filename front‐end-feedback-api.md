@@ -1,9 +1,9 @@
 ⬜ ✅
 # User
 ## /signup
-⬜ date_of_birth type change into date
+✅ date_of_birth type change into date
 
-⬜ remove email (? pending ?)
+✅ remove email from signup
 
 ## Test all user's api for normal user and content admin
 # Movie lists
