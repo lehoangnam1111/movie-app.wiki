@@ -7,7 +7,7 @@
 
 ## Test all user's api for normal user and content admin
 # Movie lists
-⬜ Add return list of movies
+✅ Add return list of movies
 
 ⬜ Update movie api will handle: add, delete movies
 
