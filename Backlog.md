@@ -23,7 +23,7 @@ VALUES ('admin', 'Admin', '2000-12-21', True, True, True, 'admin', '$2b$12$3TLgH
 
 ✅ Update movie (with admin/content_admin authorization)
 
-⬜ Delete movie (with admin/content_admin authorization) 
+✅ Delete movie (with admin/content_admin authorization) 
 
 # Comments
 
