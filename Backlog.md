@@ -12,14 +12,14 @@ VALUES ('admin', 'Admin', '2000-12-21', True, True, True, 'admin', '$2b$12$3TLgH
 
 ✅ Get public movie list
 
-⬜ Update movie list (with authorization)
+✅ Update movie list (with authorization)
 
 ⬜ Delete movie list (with authorization)
 
 # Movies
 ✅ Create movie with thumbnail
 
-⬜ Get movie by id
+✅ Get movie by id
 
 ✅ Update movie (with admin/content_admin authorization)
 
